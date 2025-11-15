@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html, body, #__next { height: 100%; }
+
+body {
+  @apply bg-bg text-gray-100 antialiased;
+}
+
+.button {
+  @apply px-3 py-2 rounded-md bg-card hover:bg-gray-800 border border-gray-700 text-sm transition;
+}
+
+.input {
+  @apply px-3 py-2 rounded-md bg-card border border-gray-700 outline-none w-full;
+}
+
+.select {
+  @apply px-3 py-2 rounded-md bg-card border border-gray-700 outline-none w-full;
+}
+
+.slider { @apply w-full; }
